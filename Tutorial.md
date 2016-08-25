@@ -12,4 +12,18 @@ The typical session includes one movie file, and optionally if captured by Kinec
 
 ## Project
 
-**PROJECT**: To store a list of related sessions. For example, a list of sessions storing snippets clipped from a movie.
+**PROJECT**: To store a list of related sessions. For example, a list of sessions storing snippets clipped from a movie. In the system, project is a directory with a "PROJECT_NAME.project" metadata file that list all its included session names. 
+
+## Workspace
+
+**WORKSPACE**: Group projects together according to some criteria. 
+
+For example, in an annotation project, one could manage using the following hierarchy:
+
+    ---- Workspace: My_Movie_Annotation
+      |------------ Project: Movie_1
+          |------------ Session: Clip_1
+          |------------ Session: Clip_2      
+      |------------ Project: Movie_2
+          |------------ Session: Clip_1
+          |------------ Session: Clip_2
