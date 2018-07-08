@@ -8,3 +8,10 @@
 Please cite this paper if you use ECAT for your project.
 
 > Tuan Do, Nikhil Krishnaswamy, and James Pustejovsky. "[ECAT: Event Capture Annotation Tool](https://github.com/tuandnvn/ecat/miscellanous/ISA2016.pdf)" Interoperability for Semantic Annotation (ISA) 2016, Portoroz, Slovenia. May 28, 2016.
+
+Other papers describing applications of ECAT 
+
+> Tuan Do, "Event-driven Movie Annotation using MPII
+Movie Dataset (https://github.com/tuandnvn/ecat/miscellanous/Event-drivenMovieAnnotationUsingMPIIMovieDataset.pdf)" In, 2nd Workshop on Storytelling with Images and Videos (2016), Amsterdam, The Netherlands
+
+> James Pustejovsky, Nikhil Krisnaswamy, Tuan Do, Getit Kehat "[The Development of Multimodal Lexical Resources](https://ufal.mff.cuni.cz/grammlex2016/pdf/GramLex07.pdf)". In, Proceedings of the Workshop on Grammar and Lexicon: interactions and interfaces (GramLex 2017), Tokyo, Japan 2016
