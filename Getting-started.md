@@ -49,10 +49,14 @@ A typical session includes one movie file, and optionally if captured by Kinect,
 
 ## Annotation output
 
-The following is an example of annotation XML output. `<objects>` stores locations of objects. Notice that the value of `no=10` is not the number of objects, but to keep track of the next object index. `objectType="2D"` means that this object is annotated on a 2-D movie, `generate="MANUAL"` means that this object is manually drawn (cf. `generate="TRACKED"` used for tracked glyph boxes and `generate="PROVIDED"` used for objects representing 3-D tracked human bodies).
+The following is an example of annotation XML output of a session. `<files>` stores all video files added into the session. 
 
-`<annotations>` stores event annotations. Each event annotation has a start and an end, a description in `<text>`, and references from text description to objects in `<ref>`. Events can also be linked together. In this example, event _The man offers the nurse some chocolate_ CAUSE _The nurse shakes her head, a bit apprehensive about this strange man next to her._.
+`<objects>` stores locations of objects. Notice that the value of `no=10` is not the number of objects, but to keep track of the next object index. `objectType="2D"` means that this object is annotated on a 2-D movie, `generate="MANUAL"` means that this object is manually drawn (cf. `generate="TRACKED"` used for tracking glyph boxes and `generate="PROVIDED"` used for objects representing 3-D tracked human bodies). `shape="Annotator.RectangleObject"` is an attribute of object specifying the type of object (here a rectangle box). `<marker>` has locations of objects across different frames.
 
+`<annotations>` stores event annotations. Each event annotation has a start and an end, a description in `<text>`, and references from text description to objects in `<ref>`. Events can also be linked together. In this example, event _The man offers the nurse some chocolate_ CAUSE event _The nurse shakes her head, a bit apprehensive about this strange man next to her._. 
+
+`<predicates>` stores a set of relations between objects. One can store unary (`SIT(X)`) or binary (`LOOK_AT(X,Y)`) predicates. Predicates can also be used to specify cross-session relations, such as `<predicate frame="0" arguments="2" ids="o7,0009_Forrest_Gump_00.03.25.467-00.03.32.445/o2" q="True" type="IDENTITY(X,Y)" />` means that `o7` in the current session is identical to `o2`.
+ 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <session name="0009_Forrest_Gump_00.03.32.445-00.03.34.862" length="58">
