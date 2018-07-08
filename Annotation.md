@@ -22,3 +22,7 @@ Marking the boundary of objects in 2-D can be used to infer object boundary in 3
 ## Object relation annotation
 
 ## Event annotation
+
+Please watch this video ([Event annotation](https://github.com/tuandnvn/ecat/tree/master/miscellanous/Event_annotation.mp4)) for a tutorial on how to annotate events and actions, as well as their participants by linking to annotated objects.
+
+Note that this tutorial is created on an older version of ECAT, but the procedure should not be changed much in later releases.
