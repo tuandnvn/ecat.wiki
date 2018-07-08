@@ -7,8 +7,8 @@ Welcome to the ECAT wiki!
     1. [Contributors](#contributors)
     1. [Contact](#contact)
 1. [[Getting Started|getting-started]]
-1. [[Functionality|functionality]]
-1. [[Capture with Microsoft-Kinect|capture]]
+1. [[Capture|capture]]
+1. [[Annotation|annotation]]
 1. [[Annotation|annotation]]
 
 ## Features
