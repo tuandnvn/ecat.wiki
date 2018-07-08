@@ -3,9 +3,10 @@
 1. [[Getting Started|Getting-started]]
    1. [Quick start](#quickstart)
    1. [Workspace management](#workspace)
-1. [[Functionality|Functionality]]
-1. [[Capture with Microsoft-Kinect|Capture]]
-1. [[Annotation|Annotation]]
+1. [[Capture|capture]]
+1. [[Annotation|annotation]]
+1. [[Publications|publications]]
+1. [[Versions tracking|versions-tracking]]
 
 ## Quick start
 
