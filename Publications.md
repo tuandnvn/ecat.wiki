@@ -1,1 +1,1 @@
-Tuan Do, Nikhil Krishnaswamy, and James Pustejovsky. "ECAT: Event Capture Annotation Tool." Interoperability for Semantic Annotation (ISA) 2016, Portoroz, Slovenia. May 28, 2016.
+Tuan Do, Nikhil Krishnaswamy, and James Pustejovsky. "[ECAT: Event Capture Annotation Tool](https://github.com/tuandnvn/ecat/miscellanous/ISA2016.pdf)" Interoperability for Semantic Annotation (ISA) 2016, Portoroz, Slovenia. May 28, 2016.
