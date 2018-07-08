@@ -1,8 +1,16 @@
+# Quick start
+
+This short tutorial introduces you to a simple working flow of ECAT. We will create a project that stores multiple sessions, each session should correspond to one capture or one movie clip. 
+
+In particular, this tutorial will show you how to annotate a movie clip (the clip we used in this annotating session is an opening scene of Forrest Gump). 
+
+[Quick start tutorial ](miscellanous/Object_annotation.mp4)
+
 # Annotation view
 
 ## Session
 
-**SESSION**: Session corresponds to either a capture of scene (using recording function) or a movie clip that can be added. Session needs to be included in one project. There are two ways to create sessions:
+**SESSION**: Session corresponds to either a capture of scene (using recording function) or a movie clip that can be added. A session needs to be included in one project. There are two ways to create sessions:
 
 1. Right click on project -> Record session -> Do the recording -> Save
 
@@ -27,3 +35,9 @@ For example, in an annotation project, one could manage using the following hier
       |------------ Project: Movie_2
           |------------ Session: Clip_1
           |------------ Session: Clip_2
+
+
+
+# Detailed tutorials for 2-D movies
+
+# Detailed tutorials for capturing, annotating and processing on 3-D environment using Microsoft Kinect.
