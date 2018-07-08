@@ -21,6 +21,27 @@ Marking the boundary of objects in 2-D can be used to infer object boundary in 3
 
 ## Object relation annotation
 
+### Predicates
+
+Relations among objects are created by users predefining a set of predicates. There are two types of predicates, unary and binary. For example, to annotate human activities, we can use a set of unary predicates, such as STAND, SIT, WALK, RUN, and a set of binary predicates such as LOOK_AT, POINT_AT, USE, HOLD etc.
+
+### Constraints
+
+Unique constraint:
+UNIQUE='PREDICATE'(X, #Y) requires Y to be unique at any time
+Mutually exclusive for unary predicates
+EXCLUSIVE='PREDICATE1'(X) # 'PREDICATE2'(X)
+
+Examples of Constraints for human activities:
+
+One person can only point at a single object at a time
+
+> UNIQUE=POINT_AT(X, #Y)
+
+One person can only take a single posture at a time
+
+> EXCLUSIVE=WALK(X) # RUN(X) # SIT(X) # STAND(X)
+
 ## Event annotation
 
 Please watch this video ([Event annotation](https://github.com/tuandnvn/ecat/tree/master/miscellanous/Event_annotation.mp4)) for a tutorial on how to annotate events and actions, as well as their participants by linking to annotated objects.
