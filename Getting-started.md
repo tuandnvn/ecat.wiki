@@ -33,14 +33,16 @@ For example, in an annotation project, one could manage using the following hier
 
 ### Project
 
-**PROJECT**: To store a list of related sessions. For example, a list of sessions storing snippets clipped from a movie. In the system, project is a directory with a "PROJECT_NAME.project" metadata file that list all its included session names. 
+**PROJECT**: To store a list of related sessions. A project is basically just a directory under an annotation workspace. When a project is open, it automatically loads all subdirectories as sessions. For example, when we have a set of movie snippets in a movie, we can create a project for the movie and a session for each movie snippet under the movie project.
+
+There is an important factor in how you should manage your workspace, which is that object annotation can be copied across sessions of the same project. Therefore, if you have video clips that share objects, e.g., multiple captured sessions of people using tools in the same environment setup, these semantically should be grouped into the same project. 
 
 ### Session
 
 **SESSION**: Session corresponds to either a capture of scene (using recording function) or a movie clip that can be added. A session needs to be included in one project. There are two ways to create sessions:
 
-1. Right click on project -> Record session -> Do the recording -> Save
+1. Right click on Project -> Record session -> Do the recording -> Save: This method works only when we have Kinect sensor to record 3-D capture. 
 
-2. Right click on project -> New session -> Give it a name -> OK
+2. Right click on Project -> New session -> Give it a name -> OK
 
-The typical session includes one movie file, and optionally if captured by Kinect, one depth file, one rig file and one rig scheme file. The metadata of the session is saved into a hidden file in the same directory _files.param_. A sample of metadata file could be seen [[here|Output format sample]] 
+A typical session includes one movie file, and optionally if captured by Kinect, one depth file, one rig file and one rig scheme file. The metadata of the session is saved into a hidden file in the same directory _files.param_. A sample of metadata file could be seen [[here|Output format sample]]
