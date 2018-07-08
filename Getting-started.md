@@ -49,7 +49,9 @@ A typical session includes one movie file, and optionally if captured by Kinect,
 
 ## Annotation output
 
-The following is an example of annotation output. Notice that the value of `no=10` is not the number of objects, but to keep track of the next object index. `objectType="2D"` means that this object is annotated on a 2-D movie, `generate="MANUAL"` means that this object is manually drawn (cf. `generate="TRACKED"` used for tracked glyph boxes and `generate="PROVIDED"` used for objects representing 3-D tracked human bodies). 
+The following is an example of annotation XML output. `<objects>` stores locations of objects. Notice that the value of `no=10` is not the number of objects, but to keep track of the next object index. `objectType="2D"` means that this object is annotated on a 2-D movie, `generate="MANUAL"` means that this object is manually drawn (cf. `generate="TRACKED"` used for tracked glyph boxes and `generate="PROVIDED"` used for objects representing 3-D tracked human bodies).
+
+`<annotations>` stores event annotations. Each event annotation has a start and an end, a description in `<text>`, and references from text description to objects in `<ref>`. Events can also be linked together. In this example, event _The man offers the nurse some chocolate_ CAUSE _The nurse shakes her head, a bit apprehensive about this strange man next to her._.
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
