@@ -10,7 +10,7 @@ Welcome to the ECAT wiki!
 1. [[Capture|capture]]
 1. [[Annotation|annotation]]
 1. [[Publications|publications]]
-1. [[Version trackings|version-tracking]]
+1. [[Versions tracking|versions-tracking]]
 
 ## Features
 
