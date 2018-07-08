@@ -1,3 +1,11 @@
+# MAE user's guide
+1. Introduction
+    1. [Features](#features)
+    1. [License](#license)
+    1. [Contributors](#contributors)
+    1. [Contact](#contact)
+1. [[Getting Started|getting-started]]
+
 # Quick start
 
 This short tutorial introduces you to a simple working flow of ECAT. We will create a project that stores multiple sessions, each session should correspond to one capture or one movie clip. 
