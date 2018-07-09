@@ -44,19 +44,31 @@ _Delete at frame_: Mark that the object doesn't exist at a frame.
 
 _Delete marker_: Remove the object bounding box at a frame. Remove the corresponding location marker in **object panel**.
 
-_Link to_: Create predicates 
+_Link to_: Create predicates binding to this object.
 
 [[/images/objectToolbox.png|Object Toolbox]]
 
 **Predicate Panel**
 
+Show the predicates that currently holding at this frame. By default, it exhibits a temporal behavior. If a predicate A is marked a frame x, A holds at frame y if `y>x`, until it is marked to be `NOT A`.
+
 [[/images/predicatePanel.png|Predicate Panel]]
 
 **Add Predicate Window**
 
-[[/images/predicatePanel.png|Predicate Panel]]
+[[/images/addPredicate.png|Add predicate Window]]
 
 **Event Panel**
+
+_Add+_: Add a new event
+
+_Link to_: Same as _Link to_ in **Object Toolbox**.
+
+_Save/Edit_: For simplicity, an event annotation needs to be switched to editing mode for modification.
+
+_Remove_: Remove event
+
+_Find objects_: Automatically find references to objects in the session by matching objects' names (case insensitive).
 
 [[/images/eventPanel.png|Event Panel]]
 
@@ -76,7 +88,7 @@ Please watch this video ([Drawing object boundary box](https://github.com/tuandn
 
 Marking the boundary of objects in 2-D can be used to infer object boundary in 3-D space by using depth-field data.
 
-## Object relation annotation
+## Object relation annotation 
 
 [[/images/optionForm.png|Object relations and contraints]]
 
