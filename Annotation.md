@@ -23,7 +23,7 @@ Marking the boundary of objects in 2-D can be used to infer object boundary in 3
 
 ## Object relation annotation
 
-![Define object relations and relation constraints](https://github.com/tuandnvn/ecat/tree/master/miscellanous/optionForm.png)
+[[https://github.com/tuandnvn/ecat/tree/master/miscellanous/optionForm.png|alt=Define object relations and relation constraints]]
 
 ### Predicates
 
