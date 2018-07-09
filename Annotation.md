@@ -62,7 +62,7 @@ Show the predicates that currently holding at this frame. By default, it exhibit
 
 _Add+_: Add a new event
 
-_Link to_: Same as _Link to_ in **Object Toolbox**.
+_Link to_: Link between different events.
 
 _Save/Edit_: For simplicity, an event annotation needs to be switched to editing mode for modification.
 
@@ -125,8 +125,16 @@ Please watch this video ([Event annotation](https://github.com/tuandnvn/ecat/tre
 
 Note that this tutorial is created in ECAT 0.1, but the procedure should not be changed much in later releases.
 
-## QA
+## Q&A
 
-1. _How do you select an object?_
+1. _How do I select an object?_
+
 There are two ways you can select an object, either by moving to a frame that the object exists, and clicking inside the bounding shape, or by selecting on the object bar panel.
-2. _Can you 
+
+2. _Can I annotate an object that appears in some frames, then disappear, then appear again?_
+
+Yes, you can. Add the object boundary at the frame it appears, then move to the frame it disappears, **Select** -> **Edit** -> **Delete at frame**. Move to the frame it appears again **Select** -> **Edit** -> **Add location**, it will appear with the bounding box at the same location as it is before removed. 
+
+3. _Can I mark an event that is comprised of multiple segments?_
+
+No, currently you couldn't do that.
