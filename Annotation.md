@@ -15,7 +15,6 @@ Annotating objects is made by users manually drawing locations and shapes of obj
 
 ### Rectangle and polygonal box annotation
 
-![AA](https://github.com/tuandnvn/ecat/tree/master/miscellanous/box.png)
 ![Object bounding annotation](https://github.com/tuandnvn/ecat/tree/master/miscellanous/box.png)
 
 Please watch this video ([Drawing object boundary box](https://github.com/tuandnvn/ecat/tree/master/miscellanous/Object_boundary.mp4)) for a tutorial on how to annotate rectange and polygonal-boundary objects.
