@@ -15,11 +15,15 @@ Annotating objects is made by users manually drawing locations and shapes of obj
 
 ### Rectangle and polygonal box annotation
 
+![Object bounding annotation](https://github.com/tuandnvn/ecat/tree/master/miscellanous/box.png)
+
 Please watch this video ([Drawing object boundary box](https://github.com/tuandnvn/ecat/tree/master/miscellanous/Object_boundary.mp4)) for a tutorial on how to annotate rectange and polygonal-boundary objects.
 
 Marking the boundary of objects in 2-D can be used to infer object boundary in 3-D space by using depth-field data.
 
 ## Object relation annotation
+
+![Define object relations and relation constraints](https://github.com/tuandnvn/ecat/tree/master/miscellanous/optionForm.png)
 
 ### Predicates
 
