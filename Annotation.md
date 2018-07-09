@@ -32,10 +32,19 @@ _Semantic type_: Type of an object. Currently you can provide it in a free-text 
 
 **Object Toolbox**
 
-_Add_: Add the currently drawing shape to be an object.
+_Add_: Add the currently drawing shape to be an object. An object bar is added to **object panel**.
 
 _Edit_: Edit the selected object.
 
+_Delete_: Delete the selected object.
+
+_Add location_: Add a new object bounding box at a frame. A location marker will be added to the object bar in **object panel**.
+
+_Delete at frame_: Mark that the object doesn't exist at a frame. 
+
+_Delete marker_: Remove the object bounding box at a frame. Remove the corresponding location marker in **object panel**.
+
+_Link to_: Create predicates 
 
 [[/images/objectToolbox.png|Object Toolbox]]
 
