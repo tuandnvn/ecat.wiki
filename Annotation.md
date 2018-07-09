@@ -2,12 +2,39 @@
 1. [[Getting Started|getting-started]]
 1. [[Capture|capture]]
 1. [[Annotation|annotation]]
+   1. [Annotation GUI](#annotation-gui)
    1. [Object annotation](#object-annotation)
    1. [Object relation annotation](#object-relation-annotation)
    1. [Event annotation](#event-annotation)
 1. [[Tracking|tracking]]
 1. [[Publications|publications]]
 1. [[Versions tracking|versions-tracking]]
+
+## Annotation GUI
+
+**Object Panel**
+
+[[/images/objectPanel.png|Object Panel]]
+
+**Object Properties**
+
+[[/images/objectProperties.png|Object Properties]]
+
+**Object Toolbox**
+
+[[/images/objectToolbox.png|Object Toolbox]]
+
+**Predicate Panel**
+
+[[/images/predicatePanel.png|Predicate Panel]]
+
+**Event Panel**
+
+[[/images/eventPanel.png|Event Panel]]
+
+**Event Properties**
+
+[[/images/eventProperties.png|Event Properties]]
 
 ## Object annotation
 
@@ -60,4 +87,6 @@ Note that this tutorial is created in ECAT 0.1, but the procedure should not be 
 
 ## QA
 
-1. 
+1. _How do you select an object?_
+There are two ways you can select an object, either by moving to a frame that the object exists, and clicking inside the bounding shape, or by selecting on the object bar panel.
+2. _Can you 
