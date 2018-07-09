@@ -14,17 +14,36 @@
 
 **Object Panel**
 
+_Select_: Select the object
+
+_Remove_: Delete the object
+
+_Generate 3D_: Only work for object annotated in a 3-D capture
+
 [[/images/objectPanel.png|Object Panel]]
 
 **Object Properties**
+
+_Generate type_: Either MANUAL, TRACKED or PROVIDED.
+
+_Semantic type_: Type of an object. Currently you can provide it in a free-text form.
 
 [[/images/objectProperties.png|Object Properties]]
 
 **Object Toolbox**
 
+_Add_: Add the currently drawing shape to be an object.
+
+_Edit_: Edit the selected object.
+
+
 [[/images/objectToolbox.png|Object Toolbox]]
 
 **Predicate Panel**
+
+[[/images/predicatePanel.png|Predicate Panel]]
+
+**Add Predicate Window**
 
 [[/images/predicatePanel.png|Predicate Panel]]
 
