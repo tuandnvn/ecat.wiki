@@ -13,5 +13,6 @@ Annotation view:
  - Generate 3 dimensional data from annotated objects and projects on the depth view.
  
 ### ECAT 0.3 ###
-
-### ECAT 0.4 (in developing) ###
+Annotation view:
+- Change from Link to Predicate (Links are binary predicates between two objects, Predicates are more generic).
+- Detect Glyph Box in both 2D and 3D modes.
