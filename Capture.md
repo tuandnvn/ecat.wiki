@@ -19,4 +19,10 @@ After the recording is stopped, you can play back the recording to decide if you
   
 [[/images/recording2.png|Save session]]
 
-There are a few options that you can change. One is Frame per second (fps), the default is 30. The other is RGB bitrate, the default is 500000.  
+### Options
+
+There are a few options that you can change:
+- Frame per second (fps), the default is 30. 
+- RGB bitrate, the default is 500000.  
+- Show rigs: show body skeleton as tracked by Kinect API.
+- Capture rigs: save body skeleton into XML file.
